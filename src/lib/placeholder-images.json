@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "A handcrafted clay pot with intricate patterns.",
+      "imageUrl": "https://picsum.photos/seed/1/600/600",
+      "imageHint": "clay pot"
+    },
+    {
+      "id": "product-2",
+      "description": "A beautifully woven wicker basket, perfect for storage or decor.",
+      "imageUrl": "https://picsum.photos/seed/2/600/600",
+      "imageHint": "woven basket"
+    },
+    {
+      "id": "product-3",
+      "description": "An elegant necklace made with colorful, hand-selected beads.",
+      "imageUrl": "https://picsum.photos/seed/3/600/600",
+      "imageHint": "beaded necklace"
+    },
+    {
+      "id": "product-4",
+      "description": "A soft, hand-knitted wool scarf in autumn colors.",
+      "imageUrl": "https://picsum.photos/seed/4/600/600",
+      "imageHint": "knitted scarf"
+    },
+    {
+      "id": "product-5",
+      "description": "A set of four ceramic mugs, each with a unique glaze.",
+      "imageUrl": "https://picsum.photos/seed/5/600/600",
+      "imageHint": "ceramic mugs"
+    },
+    {
+      "id": "product-6",
+      "description": "A leather-bound journal with embossed details.",
+      "imageUrl": "https://picsum.photos/seed/6/600/600",
+      "imageHint": "leather journal"
+    },
+    {
+      "id": "product-7",
+      "description": "A pending submission of a hand-carved wooden bowl.",
+      "imageUrl": "https://picsum.photos/seed/7/600/600",
+      "imageHint": "wooden bowl"
+    },
+    {
+      "id": "product-8",
+      "description": "A pending submission of a colorful mosaic tile coaster set.",
+      "imageUrl": "https://picsum.photos/seed/8/600/600",
+      "imageHint": "mosaic coaster"
+    },
+    {
+      "id": "product-9",
+      "description": "A rejected submission of a printed t-shirt that does not meet the handmade criteria.",
+      "imageUrl": "https://picsum.photos/seed/9/600/600",
+      "imageHint": "printed t-shirt"
+    }
+  ]
 }
